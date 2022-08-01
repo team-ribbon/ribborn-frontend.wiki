@@ -1,2 +1,2 @@
-#### [팀원1 GitHub >](https://github.com/treblabin)
-#### [팀원2 GitHub >](https://github.com/nujeyh)
+#### [@김현빈 GitHub >](https://github.com/treblabin)
+#### [@차혜준 GitHub >](https://github.com/nujeyh)
