@@ -57,6 +57,11 @@
 
 ----
 
+## 📅 프로젝트 기간
+
+- 2022.06.24 ~ 2022.08.05 (6주)
+
+---
 ## 👨‍💻 팀원 소개
 
 ### [Front-end GitHub >](https://github.com/team-ribbon/ribborn-frontend)
